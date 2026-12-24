@@ -1,0 +1,19 @@
+{
+  "name": "hello",
+  "publisher": "aura",
+  "displayName": "Hello",
+  "version": "0.1.0",
+  "description": "The smallest Aura extension: two commands and a status bar item.",
+  "engines": { "aura": "^1.0.0" },
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      { "command": "hello.say", "title": "Say Hello", "category": "Hello" },
+      { "command": "hello.greet", "title": "Greet...", "category": "Hello" }
+    ]
+  },
+  "aura": {
+    "main": { "darwin-arm64": ["bin/darwin-arm64/hello"] },
+    "permissions": []
+  }
+}

@@ -1,0 +1,20 @@
+[workspace]
+resolver = "3"
+members = ["aura-protocol", "aura-extension-sdk", "examples/hello"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.89"
+license = "MIT"
+repository = "https://github.com/softkr/Aura-sdk"
+
+[workspace.dependencies]
+aura-protocol = { path = "aura-protocol" }
+aura-extension-sdk = { path = "aura-extension-sdk" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+rust_2018_idioms = { level = "deny", priority = -1 }
